@@ -1,0 +1,1 @@
+Up to version 1.0.3, the dragged files (see [Dragg](#drag) )  are only valid for the time of the drag operation. 
