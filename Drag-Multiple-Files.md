@@ -2,8 +2,6 @@ Dragging multiple items is disabled by default. This is because DDAddin has to c
 
 You can enable dragging any number of files by setting this registry key:
 
-    Windows Registry Editor Version 5.00
-
     [HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
     "maxFiles"="-1"
 
