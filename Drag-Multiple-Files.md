@@ -6,7 +6,7 @@ You can enable dragging any number of files by setting this registry key:
     "maxFiles"="-1"
 
 
-In order activate this option for all users of the computer, set the "maxFiles" value in the related `HKEY_LOCAL_MACHINE` branch as described below:
+In order to activate this option for all users of the computer, set the "maxFiles" value in the related `HKEY_LOCAL_MACHINE` branch as described below:
 For 32bit Outlook on 64bit Windows:
 
     [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
