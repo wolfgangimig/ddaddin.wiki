@@ -1,1 +1,2 @@
 Up to version 1.0.3, the dragged files (see [Drag-Multiple-Files](../Drag-Multiple-Files) ) are only valid for the time of the drag operation. The files are deleted at the next drag or clipboard operation.
+It is planned to keep the files for a longer time in future versions.
