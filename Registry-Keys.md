@@ -1,5 +1,7 @@
 Several registry values are read by DDAddin.
 
+### General
+
 If DDAddin 32bit is used under Windows 64bit, the keys under
 
     HKEY_LOCAL_MACHINE\SOFTWARE
