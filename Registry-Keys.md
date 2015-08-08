@@ -30,6 +30,7 @@ or
     "maxFiles"="-1"
 
 Values:
+
     "1" : Only one item can be dragged (default).
     "-1": no limit
     "0" : DDAddin does not transform drag-and-drop data.
