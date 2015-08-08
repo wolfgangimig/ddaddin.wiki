@@ -21,4 +21,11 @@ The license key is stored as the default value of the following key:
 ### Maximum Files to Drag
 By default, DDAddin skips transformation of drag data, if more than one file is selected - see [Drag Multiple Files](https://github.com/wolfgangimig/ddaddin/wiki/Drag-Multiple-Files).
 
+    [HKEY_LOCAL_MACHINE\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
+    "maxFiles"="-1"
+
+or
+
+    [HKEY_CURRENT_USER\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
+    "maxFiles"="-1"
 
