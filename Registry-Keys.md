@@ -19,4 +19,6 @@ The license key is stored as the default value of the following key:
     @="your license"
 
 ### Maximum Files to Drag
-By default, DDAddin skips transformation of drag data, if more than one file is selected. 
+By default, DDAddin skips transformation of drag data, if more than one file is selected - see [Drag Multiple Files](https://github.com/wolfgangimig/ddaddin/wiki/Drag-Multiple-Files).
+
+
