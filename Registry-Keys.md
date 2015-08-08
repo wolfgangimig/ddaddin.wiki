@@ -1,3 +1,6 @@
+Several registry values are read by DDAddin.
+
+### License
 The license key is stored at the following registry key.
 
 DDAddin 32bit:
