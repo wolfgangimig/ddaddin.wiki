@@ -13,7 +13,10 @@ have to be stored at
 
 
 ### License
+The license key is stored as the default value of the following key:
 
     [HKEY_LOCAL_MACHINE\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\License]
     @="your license"
 
+### Maximum Files to Drag
+By default, DDAddin skips transformation of drag data, if more than one file is selected. 
