@@ -19,7 +19,13 @@ The license key is stored as the default value of the following key:
     @="your license"
 
 ### Maximum Files to Drag
-By default, DDAddin skips transformation of drag data, if more than one file is selected - see [Drag Multiple Files](https://github.com/wolfgangimig/ddaddin/wiki/Drag-Multiple-Files).
+This value configures, how many items can be dragged. - see [Drag Multiple Files](https://github.com/wolfgangimig/ddaddin/wiki/Drag-Multiple-Files). 
+Value:
+  "1" : Only one item can be dragged (default).
+  "-1": no limit
+  "0" : DDAddin does not transform drag-and-drop data.
+  "<n>": n > 0, number of items that can be dragged.
+
 
     [HKEY_LOCAL_MACHINE\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
     "maxFiles"="-1"
