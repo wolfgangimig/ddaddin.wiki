@@ -29,3 +29,13 @@ or
     [HKEY_CURRENT_USER\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
     "maxFiles"="-1"
 
+### Logging
+When looking for problems, a log file can be written that reports helpful program execution and state information.
+
+    [HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
+    "LogLevel"="debug"
+    "LogAppend"="false"
+    "LogFile"="d:\\temp\\log\\ddaddin.log"
+
+
+
