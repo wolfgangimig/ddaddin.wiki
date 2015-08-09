@@ -38,15 +38,15 @@ Values:
 
 
 ### KeepTempFilesMinutes
-The temporary files that are created for the dragged Outlook items are kept available for this number of minutes.
+The temporary files that are created for the dragged Outlook items are kept available for this number of minutes. The default value is 1440 minutes, which is the same as one day.
 
     [HKEY_LOCAL_MACHINE\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
-    "KeepTempFilesMinutes"="-1"
+    "KeepTempFilesMinutes"="1440"
 
 or
 
     [HKEY_CURRENT_USER\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
-    "KeepTempFilesMinutes"="-1"
+    "KeepTempFilesMinutes"="1440"
 
 
 
