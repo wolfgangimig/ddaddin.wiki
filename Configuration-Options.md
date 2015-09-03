@@ -31,8 +31,8 @@ or
 
 Values:
 
-    "1" : Only one item can be dragged (default).
-    "-1": no limit
+    "1" : Only one item can be dragged (default before 1.0.5).
+    "-1": no limit (default since 1.0.5).
     "0" : DDAddin does not transform drag-and-drop data.
     "<n>": n > 0, number of items that can be dragged.
 
@@ -57,6 +57,5 @@ When looking for problems, a log file can be written that reports helpful progra
     "LogLevel"="debug"
     "LogAppend"="false"
     "LogFile"="d:\\temp\\log\\ddaddin.log"
-
 
 
