@@ -19,7 +19,7 @@ The license key is stored as the default value of the following key:
     @="your license"
 
 ### Maximum Files to Drag
-This value defines, how many items can be dragged. - see [Drag Multiple Files](https://github.com/wolfgangimig/ddaddin/wiki/Drag-Multiple-Files). 
+This value defines, how many items can be dragged.
 
     [HKEY_LOCAL_MACHINE\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
     "MaxFiles"="-1"
