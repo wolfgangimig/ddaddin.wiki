@@ -10,7 +10,7 @@ The installation parameters (license, Addin name, ...) have to be obtained in a 
     MaxFiles=-1
 
 Whereby:
-* "DEMO" is the license key
+* "DEMO" is the license key (mandatory)
 * "My Addin" is the name of the Addin (optional, default: "DnD to HTML5 Addin for Microsoft Outlook")
 * "My Description" is the description of the Addin (optional, Addin name is used as default)
 * KeepTempFilesMinutes and MaxFiles are described [here](https://github.com/wolfgangimig/ddaddin/wiki/Configuration-Options)
