@@ -9,4 +9,10 @@ The installation parameters (license, Addin name, ...) have to be obtained in a 
     KeepTempFilesMinutes=1440
     MaxFiles=-1
 
-asdf
+Whereby:
+* "DEMO" is the license key
+* "My Addin" is the name of the Addin (optional, default: "DnD to HTML5 Addin for Microsoft Outlook")
+* "My Description" is the description of the Addin (optional, Addin name is used as default)
+* KeepTempFilesMinutes and MaxFiles are described [here](about:blank)
+
+
