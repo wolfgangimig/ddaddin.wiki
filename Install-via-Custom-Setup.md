@@ -16,4 +16,6 @@ Whereby:
 * "My Description" is the description of the Addin (optional, Addin name is used as default)
 * KeepTempFilesMinutes and MaxFiles are described [here](https://github.com/wolfgangimig/ddaddin/wiki/Configuration-Options) (optional).
 
+### Visual Studio Setup Projects
+Setup project templates can be found in [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip). They are created with [Microsoft Visual Studio 2013 Installer Projects](https://visualstudiogallery.msdn.microsoft.com/9abe329c-9bba-44a1-be59-0fbf6151054d).
 
