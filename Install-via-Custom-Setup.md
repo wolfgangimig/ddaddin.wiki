@@ -1,10 +1,12 @@
 ### Incorporate Merge Module
 In order to create your own setup, you can integrate the merge modules found in [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip) with your setup.
 
-The installation parameters (license, Addin name, ...) have to be obtained in a file named "install.cfg" in the installation directory. 
+The installation parameters (license, Addin name, ...) have to be obtained in a file named "install.cfg" in the installation directory. The file consists of one key-value pair per line. Key and value are separated by an equal sign. The following lines show an example:
 
-   License=DEMO
-   AddinFriendlyName=My DDAddin
-   AddinDescription=My 
-   KeepTempFilesMinutes=1440
-   MaxFiles=-1
+    License=DEMO
+    AddinFriendlyName=My Addin
+    AddinDescription=My Description
+    KeepTempFilesMinutes=1440
+    MaxFiles=-1
+
+asdf
