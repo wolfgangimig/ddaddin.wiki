@@ -5,7 +5,7 @@
     RUNDLL32.EXE ddaddin64.dll,RunInstall "DEMO\My Addin\My Description"
 
 Whereby:
-* "DEMO" is the license key ("[2][Wolfgang Imig #-1][2015-09-24 19:53:36][-1][21][1465466762]")
+* "DEMO" is the license key
 * "My Addin" is the name of the Addin (optional, default: "DnD to HTML5 Addin for Microsoft Outlook")
 * "My Description" is the description of the Addin (optional, Addin name is used as default)
 
