@@ -18,3 +18,5 @@ In order to uninstall execute:
     Uninstall(L"");
 
 
+_Hint: ddaddin64.dll can be found in_ [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip).
+
