@@ -21,3 +21,4 @@ Setup project templates can be found in [OEMSetup.zip](http://www.wilutions.com/
 
 
 See also:
+[Install via DLL-Function-Call](https://github.com/wolfgangimig/ddaddin/wiki/Install-via-DLL-Function-Call)
