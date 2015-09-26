@@ -4,6 +4,10 @@ DDAddin can be installed by a function call provided by its DLL file. The follow
 
     typedef UINT(__stdcall *INSTALL_FUNCTION)(LPCWSTR opts);
     INSTALL_FUNCTION Install = (INSTALL_FUNCTION)::GetProcAddress(hDDAddin, "InstallAddin");
-    INSTALL_FUNCTION Uninstall = (INSTALL_FUNCTION)::GetProcAddress(hDDAddin, "UninstallAddin");
 
-    Install(opts.c_str());
+    Install("DEMO\My Addin\My Description");
+
+
+
+
+    INSTALL_FUNCTION Uninstall = (INSTALL_FUNCTION)::GetProcAddress(hDDAddin, "UninstallAddin");
