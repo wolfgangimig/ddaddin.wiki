@@ -20,5 +20,5 @@ Whereby:
 Setup project templates can be found in [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip). They are created with [Microsoft Visual Studio 2013 Installer Projects](https://visualstudiogallery.msdn.microsoft.com/9abe329c-9bba-44a1-be59-0fbf6151054d).
 
 
-See also:
+### Other Opportunities
 [Install via DLL-Function-Call](https://github.com/wolfgangimig/ddaddin/wiki/Install-via-DLL-Function-Call)
