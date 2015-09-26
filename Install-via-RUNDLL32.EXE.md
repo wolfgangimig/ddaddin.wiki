@@ -9,3 +9,4 @@ Whereby:
 * "My Addin" is the name of the Addin (optional, default: "DnD to HTML5 Addin for Microsoft Outlook")
 * "My Description" is the description of the Addin (optional, Addin name is used as default)
 
+`Hint: ddaddin64.dll can be found in ` [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip).
