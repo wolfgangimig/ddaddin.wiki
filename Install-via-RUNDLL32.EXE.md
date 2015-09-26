@@ -9,5 +9,10 @@ Whereby:
 * "My Addin" is the name of the Addin (optional, default: "DnD to HTML5 Addin for Microsoft Outlook")
 * "My Description" is the description of the Addin (optional, Addin name is used as default)
 
+In order to uninstall execute:
+
+    RUNDLL32.EXE ddaddin64.dll,RunUninstall 
+
+
 _Hint: ddaddin64.dll can be found in_ [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip).
 
