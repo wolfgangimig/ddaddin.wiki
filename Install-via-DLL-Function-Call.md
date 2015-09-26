@@ -5,7 +5,7 @@ DDAddin can be installed via a function call provided by its DLL file. The follo
     typedef UINT(__stdcall *INSTALL_FUNCTION)(LPCWSTR opts);
     INSTALL_FUNCTION Install = (INSTALL_FUNCTION)::GetProcAddress(hDDAddin, "InstallAddin");
 
-    Install("DEMO\My Addin\My Description");
+    Install("DEMO\\My Addin\\My Description");
 
 Whereby:
 * "DEMO" is the license key
