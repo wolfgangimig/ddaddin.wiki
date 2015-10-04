@@ -14,5 +14,5 @@ In order to uninstall execute:
     RUNDLL32.EXE ddaddin64.dll,RunUninstall 
 
 
-_Hint: ddaddin64.dll can be found in_ [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip).
+_Hint: ddaddin64.dll can be found in_ [CustomSetups.zip](http://www.wilutions.com/files/CustomSetups.zip).
 
