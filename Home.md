@@ -2,4 +2,4 @@
 
 Thank you for your interest in DDAddin. This pages provide useful information to install and configure DDAddin.
 
-[Configuration Options](https://github.com/wolfgangimig/ddaddin/wiki/ConfigurationOptions)
+[Configuration Options](https://github.com/wolfgangimig/ddaddin/wiki/Configuration-Options)
