@@ -1,5 +1,5 @@
 ### Incorporate Merge Module
-In order to create your own setup, you can integrate the merge modules found in [CustomSetups.zip](http://www.wilutions.com/files/CustomSetups.zip) with your setup.
+In order to create your own setup, you can integrate the merge modules found in [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip) with your setup.
 
 ### Installation Parameters from "install.cfg"
 The installation parameters (license, Addin name, ...) have to be obtained in a text file named "install.cfg" in the installation directory. It should be encoded in UTF-8 and start with a Byte Order Mark (Use "Save-As..." in Notepad). The file consists of one key-value pair per line. Key and value are separated by an equal sign. The following lines show an example:
