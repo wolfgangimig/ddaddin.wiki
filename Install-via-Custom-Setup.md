@@ -1,5 +1,5 @@
 ### Incorporate Merge Module
-In order to create your own setup, you can integrate the merge modules found in [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip) with your setup.
+In order to create your own setup, you can integrate the merge modules found in [CustomSetups.zip](http://www.wilutions.com/files/CustomSetups.zip) with your setup.
 
 ### Installation Parameters from "install.cfg"
 The installation parameters (license, Addin name, ...) have to be obtained in a text file named "install.cfg" in the installation directory. It should be encoded in UTF-8 and start with a Byte Order Mark (Use "Save-As..." in Notepad). The file consists of one key-value pair per line. Key and value are separated by an equal sign. The following lines show an example:
@@ -17,7 +17,7 @@ Whereby:
 * KeepTempFilesMinutes and MaxFiles are described [here](https://github.com/wolfgangimig/ddaddin/wiki/Configuration-Options) (optional).
 
 ### Visual Studio Setup Projects
-Setup project templates can be found in [OEMSetup.zip](http://www.wilutions.com/files/OEMSetups.zip). They are created with [Microsoft Visual Studio 2013 Installer Projects](https://visualstudiogallery.msdn.microsoft.com/9abe329c-9bba-44a1-be59-0fbf6151054d).
+Setup project templates can be found in [CustomSetups.zip](http://www.wilutions.com/files/CustomSetups.zip). They are created with [Microsoft Visual Studio 2013 Installer Projects](https://visualstudiogallery.msdn.microsoft.com/9abe329c-9bba-44a1-be59-0fbf6151054d).
 
 
 ### Other Options
