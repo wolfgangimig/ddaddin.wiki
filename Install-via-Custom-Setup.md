@@ -13,7 +13,7 @@ Whereby:
 * KeepTempFilesMinutes and MaxFiles are described [here](https://github.com/wolfgangimig/ddaddin/wiki/Configuration-Options) (optional).
 
 ### Visual Studio Setup Projects
-Setup project templates can be found in [CustomSetups.zip](http://www.wilutions.com/files/CustomSetups.zip). They are created with [Microsoft Visual Studio 2013 Installer Projects](https://visualstudiogallery.msdn.microsoft.com/9abe329c-9bba-44a1-be59-0fbf6151054d).
+Setup project templates can be found in [CustomSetups.zip](http://www.wilutions.com/files/CustomSetups.zip). They are created with [Microsoft Visual Studio 2015 Installer Projects](https://visualstudiogallery.msdn.microsoft.com/f1cc3f3e-c300-40a7-8797-c509fb8933b9).
 
 
 ### Other Options
