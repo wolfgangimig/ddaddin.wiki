@@ -15,7 +15,7 @@ The following example creates a ribbon button as shown in the screenshot above:
 ![Outlook Ribbon Button](https://raw.githubusercontent.com/wolfgangimig/ddaddin/master/inst-ribbon.png)
 
 
-The button definition can be passed as a property value for a silent installation:
+The button definition can be passed as a property value for `DDADDIN_RIBBONINFO` to MSIEXEC in a silent installation:
 
     msiexec /i ddaddin64.msi  /l* inst.log DDADDIN_LICENSE="Your License Key" DDADDIN_RIBBONINFO=DDAddin;Drag/Drop;Active,Inactive
 
