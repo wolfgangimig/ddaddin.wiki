@@ -1,2 +1,4 @@
 Outlook Drag&Drop could also be handled by a Browser plugin, like the one of [Fabasoft](https://www.fabasoft.com/en). In this case, DDAddin could disturb the plugin's functionality, because it does not recognize anymore that the dropped data is created in Outlook. To workaround this circumstance, DDAddin can be disabled by a button on Outlook's ribbon bar.
 
+![Outlook Ribbon Button](ddaddin/image.png)
+
