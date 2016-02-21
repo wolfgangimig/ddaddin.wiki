@@ -3,7 +3,7 @@ You have the following options to automate deployment of DDAddin.
 ### Silent installation by MSIEXEC
 An installation without showing a user interface can be achieved by this command:
 
-    msiexec /i ddaddin64.msi  /l* inst.log DDADDIN_LICENSE="...Your License Key ..."
+    msiexec /i ddaddin64.msi /qn /l* inst.log DDADDIN_LICENSE="...Your License Key ..."
 
 ### Incorporate Merge Module
 In order to create your own setup, you can integrate the merge modules found in [CustomSetups.zip](http://www.wilutions.com/files/CustomSetups.zip) with your setup.
