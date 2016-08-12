@@ -65,7 +65,13 @@ returned from this application.
 Default value is true: Outlook receives always the COPY effect which keeps the item 
 where it is and does not move it to the folder of deleted items.
 
+    [HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
+    IgnoreTargetEffectIfDroppedIntoOtherApplication="true"
+
+or
+
     [HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
     IgnoreTargetEffectIfDroppedIntoOtherApplication="true"
+
 
 
