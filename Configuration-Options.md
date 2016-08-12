@@ -59,3 +59,13 @@ When looking for problems, a log file can be written that reports helpful progra
     "LogFile"="d:\\temp\\log\\ddaddin.log"
 
 
+### Target Effect
+If Outlook item (e.g. mail) is dragged into another application, ignore the drop effect (COPY or MOVE) 
+returned from this application.
+Default value is true: Outlook receives always the COPY effect which keeps the item 
+where it is and does not move it to the folder of deleted items.
+
+    [HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
+    IgnoreTargetEffectIfDroppedIntoOtherApplication="true"
+
+
