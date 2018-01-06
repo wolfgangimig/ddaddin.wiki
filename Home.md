@@ -1,6 +1,6 @@
 ### Welcome to the DDAddin Wiki!
 
-Thank you for your interest in DDAddin. This pages provide useful information to install and configure DDAddin.
+Thank you for your interest in DDAddin. This pages provide information to install and configure DDAddin.
 
 [[Installation Options|Installation-Options]]
 
