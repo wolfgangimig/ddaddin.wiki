@@ -2,7 +2,7 @@
 
 Thank you for your interest in DDAddin. This pages provide information to install and configure DDAddin.
 
-[[Installation Options|Installation-Options]]
+[[Deployment|Deploy DDAddin]]
 
 [[List of Configuration Options|Configuration-Options]]
 
