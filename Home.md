@@ -8,4 +8,4 @@ Thank you for your interest in DDAddin. This pages provide information to instal
 
 ## [[Optional Ribbon Tab|Ribbon-Tab]]
 
-## [[Optional Ribbon Tab|/files/How+to+Build+DDAddin.pdf]]
+## [[Optional Ribbon Tab|/files/How to Build DDAddin.pdf]]
