@@ -64,14 +64,60 @@ If Outlook item (e.g. mail) is dragged into another application, ignore the drop
 returned from this application.
 Default value is true: Outlook receives always the COPY effect which keeps the item 
 where it is and does not move it to the folder of deleted items.
+The key is set for the current user if she or he clicks the check-box "Always copy" on the ribbon tab.
 
-    [HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
-    IgnoreTargetEffectIfDroppedIntoOtherApplication="true"
+    [HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\
+    IgnoreTargetEffectIfDroppedIntoOtherApplication]
+    @="true"
 
 or
 
-    [HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
-    IgnoreTargetEffectIfDroppedIntoOtherApplication="true"
+    [HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\
+    IgnoreTargetEffectIfDroppedIntoOtherApplication]
+    @="true"
+
+
+### Ribbon Tab Title
+If the following key is set, a Ribbon tab is added to Outlooks user interface which allows to control DDAddin's behavior. The registry key defines the title of the tab. Or, if "true" (without quotes) is given, the tab is shown with it's default title.
+
+	[HKEY_LOCAL_MACHINE\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Ribbon.Microsoft.Outlook.Explorer]
+	@="2;ribbon tab title or true
+
+### Enable/Disable DDAddin
+In order to enable or disable DDAddin, set the this registry key as "true" or "false, default is "false" (enabled). The key is set for the current user if she or he clicks the related button on the ribbon tab.
+
+	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Locked]
+	@="false"
+
+or
+
+	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Locked]
+	@="false"
+
+### Provide Mail Information as JSON Object
+Some useful information about the mails being dragged can be provided in the text field of the drag-and-drop data in JSON format. Allowed values are "true" and "false", default is "false". The key is set for the current user if she or he clicks the check-box "Meta information" on the ribbon tab.
+
+	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextAsJSON]
+	@="false"
+
+or
+
+	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextAsJSON]
+	@="false"
+
+
+### Mail Format MSG/EML
+Mail items can be converted to EML when dropped in another application. Allowed values are "eml" and "msg", default is MSG format (no conversion). The key is set for the current user if she or he selects a format in the combo-box "Format" on the ribbon tab. 
+
+	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Format]
+	@="eml"
+
+or
+
+	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Format]
+	@="eml"
+
+
 
 
 
