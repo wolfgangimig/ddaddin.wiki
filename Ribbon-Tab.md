@@ -24,7 +24,7 @@ Select format EML, if mails should be converted into EML format when dropped int
 
 ### Always copy
 
-Basically, a drag-and-drop can copy or move an item. By holding down the SHIFT or CTRL key, the user can tell Windows which behavior she or he intends. But at least, the receiving application determines, which operation is performed. In case of a "move", the mail is deleted in Outlook, which is often not expected. Check this box "Always copy" in order to prevent the mail to be deleted.
+Basically, a drag-and-drop can copy or move an item. By holding down the SHIFT or CTRL key, the user can tell Windows which behavior she or he intends. But at least, the receiving application determines, which operation is performed. In case of a "move", the mail is deleted in Outlook, which is often not expected. Check "Always copy" in order to prevent the mail to be deleted.
 
 ### Meta information
 
