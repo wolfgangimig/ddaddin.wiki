@@ -4,11 +4,13 @@ DDAddin's functionality can be controlled on an optional Outlook Ribbon tab.
 
 # Installation
 
-To make this bar visible, enter a bar title in the setup:
+To make this bar visible, enter a tab title in the setup:
 
 [[/images/setup-ribbon.png|Outlook Ribbon Tab Installation]]
 
-In addition to an explicit bar title, the word "true" (without quotes) shows the bar with a default title.
+or set the title in the registry as described [[here|Configuration-Options#ribbon-tab-title]].
+
+In addition to an explicit tab title, the word "true" (without quotes) shows the bar with a default title.
 
 # Description
 
