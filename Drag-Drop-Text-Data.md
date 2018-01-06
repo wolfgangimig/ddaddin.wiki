@@ -9,7 +9,7 @@ The original text information supplied form Outlook contains of one line per dra
 
 # DDAddin's Text Information as JSON Object
 
-The option "Meta information", available in the Ribbon tab, instructs DDAddin to replace the sparse text provided by Outlook by a JSON Object. Changes to the option are saved in the registry as described here: [[link text|Configuration-Options]].
+The option "Meta information", available in the Ribbon tab, instructs DDAddin to replace the sparse text provided by Outlook by a JSON Object. Changes to the option are saved in the registry as described [[here|Configuration-Options#provide-mail-information-as-json-object]].
 The following example shows how the JSON text looks like when mail items are dropped into a HTML TEXTAREA:
 
 [[/images/ddaddin-dd-text.png|DDAddin Drag Drop Text Data]]
