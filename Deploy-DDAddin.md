@@ -4,9 +4,9 @@ Two MSI packages are provided to install DDAddin on Windows 32bit and Windows 64
 * ddaddin32.msi: This package installs the Add-in for Windows 32bit and Outlook 32bit.
 
 Use this MSI packages as follows:
-* If all target OS are **Windows 64bit**, then instal ddaddin64.msi.
-* If all target computers run **Outlook 32bit**, then install ddaddin32.msi.
-* Otherwise, your GPO configuration has to distinguish between Windows 32bit/64bit and install the related package ddaddin64.msi on Windows 64bit, ddaddin32.msi on Windows 32bit.
+* If all target OS are **Windows 64bit**, then install **ddaddin64.msi**.
+* If all target computers run **Outlook 32bit**, then install **ddaddin32.msi**.
+* Otherwise, your GPO configuration has to distinguish between Windows 32bit/64bit and install the related package : ddaddin64.msi on Windows 64bit, ddaddin32.msi on Windows 32bit.
 
 In order to distribute the license key, you can either set registry keys as described below. Or you can pass the license as parameter to the MSI.  
 
