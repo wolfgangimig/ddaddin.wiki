@@ -16,7 +16,7 @@ The license key is read from the Windows Registry. Deploy the following keys thr
     [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\License]
     @="your license"
 
-_Hint: @="your license" means that you set the default value of the key to "your license"._
+_Hint: @="your license" means that you set the default value of the key [HKEY_LOCAL...] to "your license"._
 
 ### Pass License key as parameter to MSIEXEC
 The license key can be passed as parameter DDADDIN_LICNENSE. 
