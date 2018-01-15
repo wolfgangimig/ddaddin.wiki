@@ -1,5 +1,6 @@
 ## MSI packages
-Two MSI packages are provided to install DDAddin on Windows 32bit and Windows 64bit. 
+Two MSI packages are provided to install DDAddin on Windows 32bit and Windows 64bit. You receive them as download links in your order fulfillment email.
+
 * ddaddin64.msi: This package installs the Add-in for Windows 64bit and Outlook 32bit or Outlook 64bit.
 * ddaddin32.msi: This package installs the Add-in for Windows 32bit and Outlook 32bit.
 
