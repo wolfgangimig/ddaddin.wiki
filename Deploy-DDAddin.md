@@ -19,12 +19,6 @@ The license key is read from the Windows Registry. Deploy the following keys thr
 
 _Hint: @="your license" means that you set the default value of the key [HKEY_LOCAL...] to "your license"._
 
-### Pass License key as parameter to MSIEXEC
-The license key can be passed as parameter DDADDIN_LICNENSE. 
-E.g. an installation without showing a user interface can be achieved by this command:
-
-    msiexec /i ddaddin64.msi /qn /l* inst.log DDADDIN_LICENSE="...Your License Key ..."
-
 ### Registry Keys to Install
 As a reference, the following links list the registry keys set during installation to register the Add-in.
 * [32bit Registry Keys](https://github.com/wolfgangimig/ddaddin/blob/master/ddaddin32.reg.txt)
