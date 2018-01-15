@@ -1,11 +1,11 @@
 ## MSI packages
 Two MSI packages are provided to install DDAddin on Windows 32bit and Windows 64bit. This packages can be easily deployed by Windows GPO. 
-* 64bit MSI: This package contains the Add-in for Windows 64bit and Outlook 32bit or Outlook 64bit.
-* 32bit MSI: This package contains the Add-in for Windows 32bit and Outlook 32bit.
+* MSI 64bit: This package installs the Add-in for Windows 64bit and Outlook 32bit or Outlook 64bit.
+* MSI 32bit: This package installs the Add-in for Windows 32bit and Outlook 32bit.
 
-If all target OS are Windows 64bit, then install 64bit MSI.
-If all target computers run Outlook 32bit, then install 32bit MSI.
-Otherwise, your GPO configuration has to distinguish between 32bit/64bit target OS and install the related package.
+If all target OS are **Windows 64bit**, then instal MSI 64bit.
+If all target computers run **Outlook 32bit**, then install MSI 32bit.
+Otherwise, your GPO configuration has to distinguish between Windows 32bit/64bit and install the related package MSI 64bit on Windows 64bit, MSI 32bit on Windows 32bit.
 
 In order to distribute the license key, you can either set registry keys as described below. Or you can pass the license as parameter to the MSI.  
 
