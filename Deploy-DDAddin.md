@@ -18,8 +18,3 @@ The license key is read from the Windows Registry. Deploy the following keys thr
     @="your license"
 
 _Hint: @="your license" means that you set the default value of the key [HKEY_LOCAL...] to "your license"._
-
-### Registry Keys to Install
-As a reference, the following links list the registry keys set during installation to register the Add-in.
-* [32bit Registry Keys](https://github.com/wolfgangimig/ddaddin/blob/master/ddaddin32.reg.txt)
-* [64bit Registry Keys](https://github.com/wolfgangimig/ddaddin/blob/master/ddaddin64.reg.txt)
