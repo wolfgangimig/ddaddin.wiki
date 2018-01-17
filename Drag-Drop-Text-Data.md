@@ -3,7 +3,7 @@ Outlook provides during drag-and-drop in addition to mail or attachment content 
 
 # Outlook's Text Information 
 
-The original text information supplied form Outlook contains of one line per dragged mail following a header line. For each mail, sender name, subject, receive date and size is provided, separated by TAB characters. In the following example, three mails were dropped into a HTML TEXTAREA on a German Outlook and Windows:
+The original text information supplied by Outlook contains of one line per dragged mail following a header line. For each mail, sender name, subject, receive date and size is provided, separated by TAB characters. In the following example, three mails were dropped into a HTML TEXTAREA on a German Outlook and Windows:
 
 [[/images/outlook-dd-text.png|Outlook Drag Drop Text Data]]
 
