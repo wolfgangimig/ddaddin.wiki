@@ -118,6 +118,17 @@ or
 	@="eml"
 
 
+### Save mails when user starts to drag
+DDAddin versions before 2.0 copied the mail items to the temporary folder when the drag operation starts. If many files are selected, the mouse cursor could show the drag cursor with delay. In version 2.0, the mails are copied when they are dropped outside Outlook. When the user starts to drag, only dummy files are created with empty content. To be prepared for target applications that require to have the contents during the drag operation, this option lets DDAddin to behave like version 1.x.
+
+	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\SaveOnBeginDrag]
+	@="true"
+
+or
+
+	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\SaveOnBeginDrag]
+	@="true"
+
 
 
 
