@@ -107,9 +107,8 @@ or
 
 
 ### Text Format
-By default, Outlook sets the text field of the drag-and-drop data as a plain text table with receive date, subject and sender. DDAddin can create some more detailled information in JSON format. Furthermore, providing text information can be disabled at all, e.g. to support SAP GUI.
+By default, Outlook sets the text field of the drag-and-drop data as a plain text table with receive date, subject and sender. DDAddin can create some more detailled information in JSON format. Furthermore, providing text information can be disabled at all, e.g. to support SAP GUI. Either set the following registry key or select the format in DDAddin's [[ribbon tab|Ribbon-Tab]].
 Allowed values for this option are "table" (Outlook table format), "json" (DDAddin JSON format), "none" (no text information). 
-  [[ribbon tab|Ribbon-Tab]].
 
 	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextAsJSON]
 	@="false"
