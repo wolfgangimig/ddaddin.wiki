@@ -31,9 +31,8 @@ Changes to the option are saved in the registry as described [[here|Configuratio
 
 ### Meta information
 
-In addition to the content of a mail or attachment, the drag-and-drop data can contain a text field. By default, Outlook provides the message subject, sender name and receive date separated by TAB characters. 
-The option "Meta information" replaces this short information by a JSON object that provides more detailed data about the mail. Web application can make use of this data e.g. to insert the mail into a list of items sorted by date.
-Changes to the option are saved in the registry as described [[here|Configuration-Options#provide-mail-information-as-json-object]].
+In addition to the content of a mail or attachment, the drag-and-drop data can contain a text field. By default, Outlook provides the message subject, sender name and receive date separated by TAB characters. DDAddin can create text information in JSON format that can be processed programmatically by the receiving application (e.g. a web site).
+Changes to the option are saved in the registry as described [[here|Configuration-Options#Text-Format]].
 
 
  
