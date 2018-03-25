@@ -8,4 +8,6 @@ Thank you for your interest in DDAddin. This pages provide information to instal
 
 ## [[Optional Ribbon Tab|Ribbon-Tab]]
 
+## [[Support SAP GUI|SAP-GUI]]
+
 ## [[Build DDAddin from Source|Build DDAddin from Source]]
