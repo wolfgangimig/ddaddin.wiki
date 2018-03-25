@@ -31,7 +31,7 @@ Changes to the option are saved in the registry as described [[here|Configuratio
 
 ### Meta information
 
-The data being exchanged during a drag-and-drop operation can include several types of information. E.g. Outlook supplies in addition to the content of a mail item, a text field that contains the message subject, sender name and receive date separated by TAB characters.
+In addition to the content of a mail or attachment, the drag-and-drop data can contain a text field. By default, Outlook provides the message subject, sender name and receive date separated by TAB characters. 
 The option "Meta information" replaces this short information by a JSON object that provides more detailed data about the mail. Web application can make use of this data e.g. to insert the mail into a list of items sorted by date.
 Changes to the option are saved in the registry as described [[here|Configuration-Options#provide-mail-information-as-json-object]].
 
