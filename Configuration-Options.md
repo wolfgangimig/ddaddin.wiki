@@ -97,12 +97,12 @@ or
 ### Provide Mail Information as JSON Object (Deprecated, see Text Format)
 Some useful information about the mails being dragged can be provided in the text field of the drag-and-drop data in JSON format. Allowed values are "true" and "false", default is "false".
 
-	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextAsJSON]
+	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextFormat]
 	@="false"
 
 or
 
-	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextAsJSON]
+	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextFormat]
 	@="false"
 
 
