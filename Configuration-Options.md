@@ -111,12 +111,12 @@ By default, Outlook sets the text field of the drag-and-drop data as a plain tex
 Allowed values for this option are "table" (Outlook table format), "json" (DDAddin JSON format), "none" (no text information). 
 
 	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextFormat]
-	@="false"
+	@="none"
 
 or
 
 	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextFormat]
-	@="false"
+	@="none"
 
 
 ### Mail Format MSG/EML
