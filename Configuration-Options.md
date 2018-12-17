@@ -143,5 +143,15 @@ or
 	@="true"
 
 
+### Handle copy/paste from clipboard 
+Since version 2.0.8.
+To allow mail or attachment items to be copied via clipboard into a browser, set this value as "true". Default is "false".
 
+	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\CaptureClipboard]
+	@="true"
+
+or
+
+	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\CaptureClipboard]
+	@="true"
 
