@@ -4,7 +4,7 @@ Several registry values are read by DDAddin.
 
 The configuration options can be set under HKEY_LOCAL_MACHINE\SOFTWARE or HKEY_CURRENT_USER\SOFTWARE. For machine related options and Outlook 32bit, the keys have to be created under HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node.
 
-In the following, the keys are described under root key HKEY_LOCAL_MACHINE\SOFTWARE in Windows Registry file format. 
+In the following, the keys are described only under root key HKEY_LOCAL_MACHINE\SOFTWARE in Windows Registry file format. 
 
 
 ### License
@@ -64,11 +64,6 @@ In order to enable or disable DDAddin, set the this registry key as "true" or "f
 	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Locked]
 	@="false"
 
-or
-
-	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Locked]
-	@="false"
-
 ### Provide Mail Information as JSON Object
 Some useful information about the mails being dragged can be provided in the text field of the drag-and-drop data in JSON format. See [Drag & Drop JSON format](Drag-Drop-Text-Data).
 To activate this format, see section "Text Format".
@@ -80,35 +75,17 @@ Allowed values for this option are "table" (Outlook table format), "json" (DDAdd
 	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextFormat]
 	@="none"
 
-or
-
-	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextFormat]
-	@="none"
-
-
 ### Mail Format MSG/EML
 Mail items can be converted to EML when dropped in another application. Allowed values are "eml" and "msg", default is MSG format (no conversion). The key is set for the current user if she or he selects a format in the combo-box "Format" on the  [[ribbon tab|Ribbon-Tab]]. 
 
 	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Format]
 	@="eml"
 
-or
-
-	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Format]
-	@="eml"
-
-
 ### Save mails when user starts to drag
 DDAddin versions before 2.0 copied the mail items to the temporary folder when the drag operation starts. If many files are selected, the mouse cursor could show the drag cursor with delay. In version 2.0, the mails are copied when they are dropped outside Outlook. When the user starts to drag, only dummy files are created with empty content. To be prepared for target applications that require to have the contents during the drag operation, this option lets DDAddin to behave like version 1.x.
 
 	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\SaveOnBeginDrag]
 	@="true"
-
-or
-
-	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\SaveOnBeginDrag]
-	@="true"
-
 
 ### Handle copy/paste from clipboard 
 Since version 2.0.8.
@@ -117,20 +94,9 @@ To allow mail or attachment items to be copied via clipboard into a browser, set
 	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\CaptureClipboard]
 	@="true"
 
-or
-
-	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\CaptureClipboard]
-	@="true"
-
-
 ### Decrypt mail 
 Since version 2.3.0.
-Decrypt and un-sign encrypted mails during DnD. This option uses Outlook API functions that are not available in Outlook's user interface. As several tests show, this functions only work for HTML encoded mails saved in MSG format.	HTML encoded mails saved as EML, or RTF encoded mails lead to an empty body.
+This option decrypts and un-signs encrypted mails during DnD. It invokes Outlook API functions that are not available in Outlook's user interface. As several tests show, this functions only work for HTML encoded mails saved in MSG format. HTML encoded mails saved as EML, or RTF encoded mails lead to an empty body.
 
-HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\DecryptEnabled
-
-			In a particular customer environment, even HTML encoded mails saved as MSG lost their body for unknown reasons.
-			In this environment, the Redemption library, http://www.dimastr.com/redemption/home.htm, allows to decrypt mails.
-			Registry option DecryptWithRedemption="true" enables Redmption libraray for decryption.
-
-HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\DecryptEnabled
+        HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\DecryptEnabled
+        @="true"
