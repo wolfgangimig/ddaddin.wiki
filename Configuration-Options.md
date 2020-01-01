@@ -94,17 +94,32 @@ or
 	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Locked]
 	@="false"
 
-### Provide Mail Information as JSON Object (Deprecated, see Text Format)
-Some useful information about the mails being dragged can be provided in the text field of the drag-and-drop data in JSON format. Allowed values are "true" and "false", default is "false".
+### Provide Mail Information as JSON Object
+Some useful information about the mails being dragged can be provided in the text field of the drag-and-drop data in JSON format. Example:
 
-	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextAsJson]
-	@="false"
+	{
+	  "items" : [
+	    {
+	      "type" : "class MailItem",
+	      "fileName" : "Taking agile to your entire company _ Jira Insiders.msg",
+	      "subject" : "Taking agile to your entire company | Jira Insiders",
+	      "receivedAtIso" : "2019-11-13T18:02:41Z",
+	      "senderMailAddress" : "noreply@mailer.atlassian.com",
+	      "senderName" : "Atlassian",
+	      "receivers" :
+	        [
+	          {
+	            "name" : "wilutions@googlemail.com",
+	            "address" : "wilutions@googlemail.com"
+	          }
+	        ],
+	      "cc" : [],
+	      "bcc" : [],
+	    }
+	  ]
+	}
 
-or
-
-	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TextAsJson]
-	@="false"
-
+To activate this format, see section "Text Format".
 
 ### Text Format
 By default, Outlook sets the text field of the drag-and-drop data as a plain text table with receive date, subject and sender. DDAddin can create some more detailled information in JSON format. Furthermore, providing text information can be disabled at all, e.g. to support SAP GUI. Either set the following registry key or select the format in DDAddin's [[ribbon tab|Ribbon-Tab]].
