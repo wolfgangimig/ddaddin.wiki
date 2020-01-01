@@ -2,14 +2,9 @@ Several registry values are read by DDAddin.
 
 ### General
 
-If DDAddin 32bit is used under Windows 64bit, the keys under
+The configuration options can be set under HKEY_LOCAL_MACHINE\SOFTWARE or HKEY_CURRENT_USER\SOFTWARE. For machine related options and Outlook 32bit, the keys have to be created under HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node.
 
-    HKEY_LOCAL_MACHINE\SOFTWARE
-
-have to be stored at
-
-    HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node
-
+In the following, the keys are described under root key HKEY_LOCAL_MACHINE\SOFTWARE in Windows Registry file format. 
 
 
 ### License
@@ -24,11 +19,6 @@ This value defines, how many items can be dragged.
     [HKEY_LOCAL_MACHINE\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
     "MaxFiles"="-1"
 
-or
-
-    [HKEY_CURRENT_USER\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
-    "MaxFiles"="-1"
-
 Values:
 
     "1" : Only one item can be dragged (default before 1.0.5).
@@ -36,19 +26,11 @@ Values:
     "0" : DDAddin does not transform drag-and-drop data.
     "<n>": n > 0, number of items that can be dragged.
 
-
 ### KeepTempFilesMinutes
 The temporary files that are created for the dragged Outlook items are kept available for this number of minutes. The default value is 1440 minutes, which is the same as one day.
 
     [HKEY_LOCAL_MACHINE\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
     "KeepTempFilesMinutes"="1440"
-
-or
-
-    [HKEY_CURRENT_USER\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook]
-    "KeepTempFilesMinutes"="1440"
-
-
 
 ### Logging
 When looking for problems, a log file can be written that reports helpful program execution and state information.
@@ -69,13 +51,6 @@ The key is set for the current user if she or he clicks the check-box "Always co
     [HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\
     IgnoreTargetEffectIfDroppedIntoOtherApplication]
     @="true"
-
-or
-
-    [HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\
-    IgnoreTargetEffectIfDroppedIntoOtherApplication]
-    @="true"
-
 
 ### Ribbon Tab Title
 If the following key is set, a  [[ribbon tab|Ribbon-Tab]] is added to Outlooks user interface which allows to control DDAddin's behavior. The registry key defines the title of the tab. Or, if "true" (without quotes) is given, the tab is shown with it's default title.
@@ -147,3 +122,15 @@ or
 	[HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\CaptureClipboard]
 	@="true"
 
+
+### Decrypt mail 
+Since version 2.3.0.
+Decrypt and un-sign encrypted mails during DnD. This option uses Outlook API functions that are not available in Outlook's user interface. As several tests show, this functions only work for HTML encoded mails saved in MSG format.	HTML encoded mails saved as EML, or RTF encoded mails lead to an empty body.
+
+HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\DecryptEnabled
+
+			In a particular customer environment, even HTML encoded mails saved as MSG lost their body for unknown reasons.
+			In this environment, the Redemption library, http://www.dimastr.com/redemption/home.htm, allows to decrypt mails.
+			Registry option DecryptWithRedemption="true" enables Redmption libraray for decryption.
+
+HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\DecryptEnabled
