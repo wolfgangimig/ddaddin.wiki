@@ -95,30 +95,7 @@ or
 	@="false"
 
 ### Provide Mail Information as JSON Object
-Some useful information about the mails being dragged can be provided in the text field of the drag-and-drop data in JSON format. Example:
-
-	{
-	  "items" : [
-	    {
-	      "type" : "class MailItem",
-	      "fileName" : "Taking agile to your entire company _ Jira Insiders.msg",
-	      "subject" : "Taking agile to your entire company | Jira Insiders",
-	      "receivedAtIso" : "2019-11-13T18:02:41Z",
-	      "senderMailAddress" : "noreply@mailer.atlassian.com",
-	      "senderName" : "Atlassian",
-	      "receivers" :
-	        [
-	          {
-	            "name" : "wilutions@googlemail.com",
-	            "address" : "wilutions@googlemail.com"
-	          }
-	        ],
-	      "cc" : [],
-	      "bcc" : [],
-	    }
-	  ]
-	}
-
+Some useful information about the mails being dragged can be provided in the text field of the drag-and-drop data in JSON format. See [Drag & Drop JSON format](Drag-Drop-Text-Data).
 To activate this format, see section "Text Format".
 
 ### Text Format
