@@ -11,3 +11,5 @@ Thank you for your interest in DDAddin. This pages provide information to instal
 ## [[Support SAP GUI|SAP-GUI]]
 
 ## [[Build DDAddin from Source|Build DDAddin from Source]]
+
+## [FAQ](FAQ)
