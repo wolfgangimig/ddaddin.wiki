@@ -1,0 +1,3 @@
+# Installation of NAMED USER fails on Windows 7
+
+If the installation fails with message "The license key could not be verified..." install the Windows update for TLS 1.1/1.2 as described [here](https://support.microsoft.com/en-us/help/3140245/update-to-enable-tls-1-1-and-tls-1-2-as-default-secure-protocols-in-wi).
