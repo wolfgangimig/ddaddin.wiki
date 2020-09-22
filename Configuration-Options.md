@@ -56,7 +56,7 @@ The key is set for the current user if she or he clicks the check-box "Always co
 If the following key is set, a  [[ribbon tab|Ribbon-Tab]] is added to Outlooks user interface which allows to control DDAddin's behavior. The registry key defines the title of the tab. Or, if "true" (without quotes) is given, the tab is shown with it's default title.
 
 	[HKEY_LOCAL_MACHINE\SOFTWARE\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\Ribbon.Microsoft.Outlook.Explorer]
-	@="2;ribbon tab title or true
+	@="2;ribbon tab title or true"
 
 ### Enable/Disable DDAddin
 In order to enable or disable DDAddin, set the this registry key as "true" or "false, default is "false" (enabled). The key is set for the current user if she or he clicks the related button on the  [[ribbon tab|Ribbon-Tab]].
