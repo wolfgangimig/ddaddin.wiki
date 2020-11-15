@@ -5,7 +5,9 @@ Follow the "Update detail information" section on this page to set the "DefaultS
 
 # Mails deleted from Outlook on DnD
 
-A mail dragged onto a website should not be deleted from Outlook (or moved to trash) by default. However, this seems to happen in some environments or for some websites. If you have access to the source code of the website, the following statements can help to solve the problem.
+A mail dragged onto a website should not be deleted from Outlook (or moved to trash) by default. DDAddin ignores the drop effect returned from the receiving application if [IgnoreTargetEffectIfDroppedIntoOtherApplication](https://github.com/wolfgangimig/ddaddin/wiki/Configuration-Options#target-effect) is set as "true" (default).
+
+However, if you have access to the source code of the website, the following statements can also provide the mail from being deleted.
 
     onDrop(event: any) {
         // Ensure to use the copy dropEffect. On some browser this is default to none.
