@@ -6,3 +6,19 @@ Follow the "Update detail information" section on this page to set the "DefaultS
 # Mails deleted from Outlook on DnD
 
 A mail dragged onto a website should not be deleted from Outlook (or moved to trash) by default. However, this seems to happen in some environments or for some websites. 
+
+
+` onDrop(event: any) {`
+    `// Ensure to use the copy dropEffect. On some browser this is default to none.`
+    `event.dataTransfer.dropEffect = 'copy';`
+    `event.stopPropagation();`
+    `event.preventDefault();`
+    `...`
+`} onDragOver(event: any) {`
+    `// Ensure to use the copy dropEffect. On some browser this is default to none.`
+    `event.dataTransfer.dropEffect = 'copy';`
+    `event.stopPropagation();`
+    `event.preventDefault();`
+`}`
+
+
