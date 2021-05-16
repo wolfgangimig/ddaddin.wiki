@@ -87,13 +87,6 @@ DDAddin versions before 2.0 copied the mail items to the temporary folder when t
 	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\SaveOnBeginDrag]
 	@="true"
 
-### Handle copy/paste from clipboard 
-Since version 2.0.8.
-To allow mail or attachment items to be copied via clipboard into a browser, set this value as "true". Default is "false".
-
-	[HKEY_LOCAL_MACHINE\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\CaptureClipboard]
-	@="true"
-
 ### Decrypt mail 
 Since version 2.3.0.
 This option decrypts and un-signs encrypted mails during DnD. It invokes Outlook API functions that are not available in Outlook's user interface. As several tests show, this functions only work for HTML encoded mails saved in MSG format. HTML encoded mails saved as EML, or RTF encoded mails lead to an empty body.
