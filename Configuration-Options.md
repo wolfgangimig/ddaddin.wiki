@@ -93,3 +93,10 @@ This option decrypts and un-signs encrypted mails during DnD. It invokes Outlook
 
         HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\DecryptEnabled
         @="true"
+
+### Read-only temporary files 
+Since version 2.8.0.
+Version 2.8.0 sets the mail receive date as file create date, last modified date and last access date. If EML is used as export format, the file dates might be updated by Windows Explorer for inexplicable reasons. In order to retain the original date attributes the temporary files can be protected by the read-only flag. Default value is "false".
+
+        HKEY_CURRENT_USER\Software\WILUTIONS\DnD to HTML5 Addin for Microsoft Outlook\TempFileReadOnly
+        @="true"
